@@ -1,0 +1,35 @@
+# Keil 构建产物
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.axf
+*.lst
+*.map
+*.htm
+*.lnp
+*.sct
+*.o
+*.d
+*.crf
+
+# 构建日志
+build_matrix.log
+_build_*.log
+
+# Python
+__pycache__/
+*.pyc
+Tools/__pycache__/
+
+# 串口日志
+Docs/run_*.log
+*.stop_*
+
+# 系统
+Thumbs.db
+.DS_Store

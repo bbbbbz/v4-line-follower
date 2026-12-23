@@ -1,0 +1,27 @@
+{
+  "title": "V2 路线表 · RoutePlan_Route[]（可镜像）",
+  "desc": "从 final_ris298n_v2/Hardware/RoutePlan.c 解析；--pair 模式按表逐段累积几何，--mirror 对应固件 km1 角度取反",
+  "route": "RoutePlan_Route",
+  "expected_steps": 22,
+  "px_per_cm": 1.0,
+  "viewBox": [0, 0, 900, 520],
+  "pair_origin": [450, 210],
+  "pair_dir0": -90.0,
+  "headings": [
+    { "x": 30, "y": 22, "text": "V2 路线表 · RoutePlan_Route[] · 逐段=直行 + 转弯" },
+    { "x": 30, "y": 40, "text": "实线=直行(带纠偏) · 弧线+文字=PT定点转弯(正=右/负=左) · 九宫格5段已 #if 0 跳过" },
+    { "x": 30, "y": 56, "text": "镜像 = turnX10 取反(固件 km1)，直行里程与顺序不变；点下方按钮可暂停/重播/调速" }
+  ],
+  "legend": [
+    { "var": "--viz-series-1", "label": "直行(纠偏)" },
+    { "var": "--viz-series-4", "label": "定点转弯" }
+  ],
+  "segments": [
+    { "name": "A 出盒45°", "start": 0, "end": 2 },
+    { "name": "B 长直178", "start": 2, "end": 3 },
+    { "name": "C 三角形", "start": 3, "end": 9 },
+    { "name": "D 到九宫格", "start": 9, "end": 10 },
+    { "name": "E 出格到八字", "start": 10, "end": 15 },
+    { "name": "F 八字M形", "start": 15, "end": 22 }
+  ]
+}

@@ -1,0 +1,9 @@
+[  109.542] === 2WD Line Follower V2.1 (G9 segment-type trigger) ===
+[  109.543] V2.1: G9 400seg=全触发 / 800seg=居中500保护 / E22出格专属右转灯型
+[  109.543] START MODE: INITIAL-START (dash to line, from seg0)
+[  109.543] MIRROR: ON at boot (all turns reversed; km0 to disable)
+[  109.543] Cmd: k(状态) kz1/kz0(起点撞线) km1/km0(镜像) ke1/ke0(使能) tn<角度> sp1/sp0
+[  109.606] DRIVE: 2WD (rear wheels only) + front caster
+[  109.606] reset: SOFTWARE
+[  109.606] found 0x68 (WHO_AM_I=0x68), gyro calib done
+[  109.607] press PB12 to start/stop

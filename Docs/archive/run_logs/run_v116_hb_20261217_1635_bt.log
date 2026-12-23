@@ -1,0 +1,11 @@
+[    0.078] [CMD] unknown: 
+[    5.081] === 2WD Line Follower V4 (BT mode switch) ===
+[    5.144] V4: r1..r4=镜像走法 l1..l4=非镜像走法 (数字=①468/②248/③138/④349, 全程起步)
+[    5.145]     tg=跳格 gq=格前 gh=格后 (单独命令, 只改起点; 停车态发, 下次发车生效)
+[    5.145] BOOT MODE: mirror=OFF way=①468 start=FULL(全程) (default; override by BT cmd)
+[    5.145] Cmd: r/l+数字(走法) tg/gq/gh(起点) k(状态) kz1/kz0 km1/km0 tn<角度> sp1/sp0
+[    5.145] Bench(only when stopped): xb<L>,<R>=drive% -100..100, x0=stop, xe=enc raw/delta/total
+[    5.147] DRIVE: 2WD (rear wheels only) + front caster
+[    5.147] reset: UNKNOWN
+[    5.207] found 0x68 (WHO_AM_I=0x68), gyro calib done
+[    5.207] press PA0 to start/stop

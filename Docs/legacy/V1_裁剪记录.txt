@@ -1,0 +1,75 @@
+===== 根目录历史构建日志 =====
+===== Keil 中间产物目录 =====
+===== Objects 中间产物（保留 Project.hex / Project.sct）=====
+===== Docs 历史 A/B 日志与旧 hex 归档 =====
+Docs/v7p5_AB
+Docs/v7p52_AB
+Docs/v7p55_AB
+Docs/v7p561_AB
+Docs/v7p563_AB
+Docs/v7p564_AB
+Docs/v8p0_AB
+Docs/v8p1_AB
+Docs/v8p2_AB
+Docs/v8p3_AB
+Docs/v8p4_AB
+Docs/v8p5_AB
+Docs/v8p6_AB
+Docs/v8p7_AB
+Docs/hex
+===== Docs 历史日志 / 锁 / 停用标记 =====
+Docs/.stop_v81
+Docs/.stop_v81_run3
+Docs/.stop_v81b
+Docs/check_hw_1201.log
+Docs/run_v81.log
+Docs/run_v81.log.lock
+Docs/run_v8p1_298n.log
+Docs/run_v8p1_298n_r3.log
+Docs/run_v8p5_tri.log
+Docs/run_v8p6_1112.log
+Docs/run_v8p6_verify.log
+===== Docs 过时诊断文档（内容已提炼进 V1_* 说明）=====
+Docs/ForkExecutor审查报告_2026-11-09.md
+Docs/MPU6050零漂故障诊断与修复_2026-11-09.md
+Docs/V7.51_三岔特征识别_2026-11-20.md
+Docs/V7.52_电阻往返门_2026-11-20.md
+Docs/V7.55_出岛岔口右转SEEK全白修复_2026-11-20.md
+Docs/V7.55_出岛首直线拐弯诊断_2026-11-20.md
+Docs/V7.55_出岛首直线楔形加速诊断_2026-11-20.md
+Docs/V7.55_回归基础纠偏_2026-11-20.md
+Docs/V7.55_转角清楔形修复_2026-11-20.md
+Docs/V7.5_丢线模式开关_2026-11-19.md
+Docs/V7.5_转角特征触发14cm_2026-11-19.md
+Docs/v6.1变更说明_2026-11-12.md
+Docs/v6.3路线表_2026-11-15.md
+Docs/往届疯狂电路组FEI源码查阅与v6迁移报告_2026-11-09.md
+Docs/改动报告_里程每次发车清零_2026-11-09.md
+Docs/环岛单独推车标定_2026-11-15.md
+Docs/设计契约_2WD_v4.md
+Docs/md2docx.py
+Docs/环岛脚本_叠加赛道图.png
+Docs/环岛脚本_白底图.png
+===== host 测试编译产物与备份 =====
+Tests/host/out
+Tests/host/test_linefollower.c.bak-before-55
+===== 废弃脚本 / 缓存 / 备份文件 =====
+Tools/__pycache__
+Tools/_generated
+Tools/make_table_v63.py
+Hardware/LineSensor.h.bak_linemode
+Hardware/Serial.c.bak_115200
+===== 裁剪后核心资产自检 =====
+[OK] Objects/Project.hex
+[OK] Objects/Project.sct
+[OK] Docs/v8p18_AB/Project_v8p18_dist_black.hex
+[OK] Project.uvprojx
+[OK] Makefile
+[OK] README.md
+[OK] Tools/mode_switch.py
+[OK] Tools/serial_log.py
+[OK] Tools/grid9_cells.py
+[OK] User/main.c
+[OK] Hardware/Grid9.c
+[OK] Hardware/PrecisionTurn.c
+DONE

@@ -1,0 +1,102 @@
+*** Using Compiler 'V6.24', folder: 'D:\MDK-ARM\ARM\ARMCLANG\Bin'
+Rebuild target 'Target 1'
+compiling stm32f10x_gpio.c...
+compiling Motor.c...
+compiling WheelSpeed.c...
+compiling system_stm32f10x.c...
+compiling CmdParser.c...
+compiling Tick.c...
+compiling stm32f10x_dbgmcu.c...
+compiling stm32f10x_iwdg.c...
+compiling stm32f10x_rcc.c...
+compiling misc.c...
+compiling LineSensor.c...
+compiling SpeedLoop.c...
+compiling stm32f10x_tim.c...
+compiling Drive.c...
+compiling stm32f10x_usart.c...
+assembling startup_stm32f10x_md.s...
+compiling Encoder.c...
+compiling Odometer.c...
+compiling Serial.c...
+compiling Board.c...
+compiling LineMaskFilter.c...
+compiling RaceLog.c...
+Hardware/RoutePlan.c(156): error: expected '}'
+  156 | const RouteSeg_t RouteWay1[]  = { RP_ROUTE_HEAD RP_D1  RP_E1 RP_ROUTE_TAIL };
+      |                                                        ^
+Hardware/RoutePlan.c(85): note: expanded from macro 'RP_E1'
+   85 |     {  800,  -900, 0, 0, 0, SEG_ATTR_G9 | SEG_ATTR_G9_LONG },                \
+      |     ^
+Hardware/RoutePlan.c(156): note: to match this '{'
+  156 | const RouteSeg_t RouteWay1[]  = { RP_ROUTE_HEAD RP_D1  RP_E1 RP_ROUTE_TAIL };
+      |                                 ^
+Hardware/RoutePlan.c(157): error: expected '}'
+  157 | const RouteSeg_t RouteWay2[]  = { RP_ROUTE_HEAD RP_D2  RP_E2 RP_ROUTE_TAIL };
+      |                                                        ^
+Hardware/RoutePlan.c(102): note: expanded from macro 'RP_E2'
+  102 |     {  400,   900, 0, 0, 0, SEG_ATTR_G9 },  \
+      |     ^
+Hardware/RoutePlan.c(157): note: to match this '{'
+  157 | const RouteSeg_t RouteWay2[]  = { RP_ROUTE_HEAD RP_D2  RP_E2 RP_ROUTE_TAIL };
+      |                                 ^
+Hardware/RoutePlan.c(158): error: expected '}'
+  158 | const RouteSeg_t RouteWay3[]  = { RP_ROUTE_HEAD RP_D3  RP_E3 RP_ROUTE_TAIL };
+      |                                                        ^
+Hardware/RoutePlan.c(120): note: expanded from macro 'RP_E3'
+  120 |     {  400,   900, 0, 0, 0, SEG_ATTR_G9 },  \
+      |     ^
+Hardware/RoutePlan.c(158): note: to match this '{'
+  158 | const RouteSeg_t RouteWay3[]  = { RP_ROUTE_HEAD RP_D3  RP_E3 RP_ROUTE_TAIL };
+      |                                 ^
+Hardware/RoutePlan.c(159): error: expected '}'
+  159 | const RouteSeg_t RouteWay4[]  = { RP_ROUTE_HEAD RP_D4  RP_E4 RP_ROUTE_TAIL };
+      |                                                        ^
+Hardware/RoutePlan.c(138): note: expanded from macro 'RP_E4'
+  138 |     {  400,  -900, 0, 0, 0, SEG_ATTR_G9 },  \
+      |     ^
+Hardware/RoutePlan.c(159): note: to match this '{'
+  159 | const RouteSeg_t RouteWay4[]  = { RP_ROUTE_HEAD RP_D4  RP_E4 RP_ROUTE_TAIL };
+      |                                 ^
+Hardware/RoutePlan.c(160): error: expected '}'
+  160 | const RouteSeg_t RouteSkip[]  = { RP_ROUTE_HEAD RP_DSKIP RP_E4 RP_ROUTE_TAIL };
+      |                                                          ^
+Hardware/RoutePlan.c(138): note: expanded from macro 'RP_E4'
+  138 |     {  400,  -900, 0, 0, 0, SEG_ATTR_G9 },  \
+      |     ^
+Hardware/RoutePlan.c(160): note: to match this '{'
+  160 | const RouteSeg_t RouteSkip[]  = { RP_ROUTE_HEAD RP_DSKIP RP_E4 RP_ROUTE_TAIL };
+      |                                 ^
+Hardware/RoutePlan.c(162): error: invalid application of 'sizeof' to an incomplete type 'const RouteSeg_t[]'
+  162 | const uint8_t RouteLen1 = (uint8_t)(sizeof(RouteWay1) / sizeof(RouteWay1[0]));
+      |                                           ^~~~~~~~~~~
+Hardware/RoutePlan.c(163): error: invalid application of 'sizeof' to an incomplete type 'const RouteSeg_t[]'
+  163 | const uint8_t RouteLen2 = (uint8_t)(sizeof(RouteWay2) / sizeof(RouteWay2[0]));
+      |                                           ^~~~~~~~~~~
+Hardware/RoutePlan.c(164): error: invalid application of 'sizeof' to an incomplete type 'const RouteSeg_t[]'
+  164 | const uint8_t RouteLen3 = (uint8_t)(sizeof(RouteWay3) / sizeof(RouteWay3[0]));
+      |                                           ^~~~~~~~~~~
+Hardware/RoutePlan.c(165): error: invalid application of 'sizeof' to an incomplete type 'const RouteSeg_t[]'
+  165 | const uint8_t RouteLen4 = (uint8_t)(sizeof(RouteWay4) / sizeof(RouteWay4[0]));
+      |                                           ^~~~~~~~~~~
+Hardware/RoutePlan.c(166): error: invalid application of 'sizeof' to an incomplete type 'const RouteSeg_t[]'
+  166 | const uint8_t RouteLenSkip = (uint8_t)(sizeof(RouteSkip) / sizeof(RouteSkip[0]));
+      |                                              ^~~~~~~~~~~
+Hardware/RoutePlan.c(170): error: initializer element is not a compile-time constant
+  170 | uint8_t           RoutePlan_RouteLen = RouteLen4;
+      |                                        ^~~~~~~~~
+Hardware/RoutePlan.c(487): warning: unused parameter 'start' [-Wunused-parameter]
+  487 | void RoutePlan_SetConfig(uint8_t mirror, uint8_t way, uint8_t start)
+      |                                                               ^
+1 warning and 11 errors generated.
+compiling RoutePlan.c...
+compiling stm32f10x_it.c...
+compiling PatternTrigger.c...
+compiling Imu.c...
+compiling TurnCtl.c...
+compiling LineAlign.c...
+compiling main.c...
+compiling SprintProfile.c...
+".\Objects\Project.axf" - 11 Error(s), 1 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02

@@ -1,0 +1,102 @@
+[    0.120] [CMD] unknown: +CONNECTING<<CONNECTED
+[   22.679] >> gyro cal ok  bias=-63
+[   22.743] [CFG] LINE_LEVEL=0 LINE_MODE=0 LINE_MASK=255 LAMP_GATE=1 GATE_MAX=2 CLIP2=0 GYRO_DAMP=120 GUARD=200 OVER=200 PRE_ADV=33 D45_ADV=15 LOST_ADV=20 FINE_DPS=45 BRAKE_A_LEARN=1 ROUTE_LEN=33
+[   22.743] [LEGEND] t=ms ctl=实际写电机者(PID/LAGATE/DASH/TCPRE/TCTURN/TCBRK/STOP/NONE)
+[   22.805] [LEGEND] owns=仲裁授权(RP/LA/TG/TC) mode=START/GUARD/WIN/TURN trig=0无/1直角/2其他/3DIAG45/4定点
+[   22.932] [LEGEND] tcst=TC状态(1加速/2减速/3爬行/4刹车) wd/wa=期望/实际角速x10 fine=补�sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=30,31 slp=40,33 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   22.994] t=91498 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-1 d=98 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=19,21 slp=49,35 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.056] t=91548 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-2 d=119 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=16,18 slp=51,31 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.181] t=91598 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-3 d=138 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,16 slp=50,30 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.244] t=91648 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-5 d=157 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=16,16 slp=45,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 b7 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.370] t=91898 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=246 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=39,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.432] t=91948 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=263 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=40,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.527] t=91998 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=280 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=41,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.527] t=92048 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=297 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,15 slp=42,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.590] t=92098 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=313 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=12,14 slp=48,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.647] t=92148 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=330 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=48,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.647] t=92198 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-8 d=347 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,15 slp=48,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.698] t=92248 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-9 d=364 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,15 slp=45,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.736] t=92298 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-9 d=382 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,15 slp=45,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.736] t=92348 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-9 d=399 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=46,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.848] t=92398 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-10 d=416 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=46,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.848] t=92448 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-10 d=434 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=16,15 slp=41,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.901] t=92498 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-11 d=452 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=41,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   23.901] >> stop
+[   25.828] >> gyro cal ok  bias=-116
+[   25.828] [CFG] LINE_LEVEL=0 LINE_MODE=0 LINE_MASK=255 LAMP_GATE=1 GATE_MAX=2 CLIP2=0 GYRO_DAMP=120 GUARD=200 OVER=200 PRE_ADV=33 D45_ADV=15 LOST_ADV=20 FINE_DPS=45 BRAKE_A_LEARN=1 ROUTE_LEN=33
+[   25.828] [LEGEND] t=ms ctl=实际写电机者(PID/LAGATE/DASH/TCPRE/TCTURN/TCBRK/STOP/NONE)
+[   25.828] [LEGEND] owns=仲裁授权(RP/LA/TG/TC) mode=START/GUARD/WIN/TURN trig=0无/1直角/2其他/3DIAG45/4定点
+[   25.828] [LEGEND] tcst=TC状态(1加速/2减速/3爬行/4刹车) wd/wa=期望/实际角速x10 fine=补位次数
+[   25.871] [LEGEND] slt/sla/slp=速度环 目标/实际/PWM (计数每10ms), sflt=1堵转锁死
+[   25.871] [LEGEND] wp=楔形阶段0空/1抬/2斜/3收 wx=本次斜行mm(固定80) wo=目标偏角x10 wt=目标航向偏移x10 wr=退出原因
+[   25.871] [LEGEND] by=进入基准航向x10 dy=本帧航向误差x10 gy=本帧陀螺原始x10 (只偏1灯|err|=2走楔形)
+[   25.871] [START] t=94469 d=0
+[   25.871] >> start
+[   25.871] >> dash: straight to finish line
+[   25.929] t=94475 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=3 d=0 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=5,5 slp=136,137 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   25.992] t=94525 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-2 d=31 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=31,35 slp=75,65 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.055] t=94575 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-16 d=69 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=26,31 slp=54,33 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.180] t=94625 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-30 d=95 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=20,21 slp=53,35 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.242] t=94675 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-42 d=117 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=18,18 slp=49,31 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.304] t=94725 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-50 d=137 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,17 slp=50,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.428] t=94775 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-52 d=155 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,15 slp=49,29 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   26.428] >> stop
+[   27.722] >> gyro cal ok  bias=40
+[   27.722] [CFG] LINE_LEVEL=0 LINE_MODE=0 LINE_MASK=255 LAMP_GATE=1 GATE_MAX=2 CLIP2=0 GYRO_DAMP=120 GUARD=200 OVER=200 PRE_ADV=33 D45_ADV=15 LOST_ADV=20 FINE_DPS=45 BRAKE_A_LEARN=1 ROUTE_LEN=33
+[   27.722] [LEGEND] t=ms ctl=实际写电机者(PID/LAGATE/DASH/TCPRE/TCTURN/TCBRK/STOP/NONE)
+[   27.722] [LEGEND] owns=仲裁授权(RP/LA/TG/TC) mode=START/GUARD/WIN/TURN trig=0无/1直角/2其他/3DIAG45/4定点
+[   27.722] [LEGEND] tcst=TC状态(1加速/2减速/3爬行/4刹车) wd/wa=期望/实际角速x10 fine=补位次数
+[   27.781] [LEGEND] slt/sla/slp=速度环 目标/实际/PWM (计数每10ms), sflt=1堵转锁死
+[   27.863] [LEGEND] wp=楔形阶段0空/1抬/2斜/3收 wx=本次斜行mm(固定80) wo=目标偏角x10 wt=目标航向偏移x10 wr=退出原因
+[   27.863] [LEGEND] by=进入基准航向x10 dy=本帧航向误差x10 gy=本帧陀螺原始x10 (只偏1灯|err|=2走楔形)
+[   27.863] [START] t=96371 d=0
+[   27.863] >> start
+[   27.863] >> dash: straight to finish line
+[   27.863] t=96376 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=0 d=0 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=4,5 slp=138,136 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   27.922] t=96427 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=2 d=33 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=31,35 slp=76,65 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   27.922] t=96477 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=1 d=71 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=28,31 slp=49,32 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.047] t=96527 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=3 d=95 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=18,21 slp=57,35 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.174] t=96577 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=8 d=118 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=se=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=16,14 slp=43,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.237] t=96827 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=21 d=210 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=44,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.299] t=96877 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=24 d=227 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=43,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.422] t=96927 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=25 d=244 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=45,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.511] t=96977 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=26 d=261 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=46,30 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.511] t=97027 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=27 d=277 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=49,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.562] t=97077 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=29 d=294 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,15 slp=51,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.624] t=97127 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=30 d=311 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=48,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.687] t=97177 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=31 d=329 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=46,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.750] t=97227 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=33 d=346 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=46,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.750] t=97277 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=37 d=363 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=50,29 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.812] t=97327 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=38 d=380 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,15 slp=47,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.861] t=97377 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=40 d=399 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=16,15 slp=43,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.861] t=97427 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=41 d=416 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=42,29 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.920] t=97477 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=45 d=433 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=45,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   28.920] t=97527 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=50 d=450 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=44,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.042] t=97577 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=55 d=467 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=47,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.043] t=97627 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=58 d=483 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=51,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.166] t=97677 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=61 d=500 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,15 slp=51,26 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.166] t=97727 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=65 d=517 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,15 slp=47,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.228] t=97777 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=69 d=535 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=14,14 slp=48,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.228] t=97827 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=74 d=553 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=46,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.290] t=97877 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=79 d=569 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=13,14 slp=49,27 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.352] t=97927 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=87 d=587 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,15 slp=45,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.477] t=97977 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=94 d=605 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=72 dl=72 dr=72 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=15,14 slp=43,28 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   29.477] >> stop
+
+==============================================================
+统计摘要
+--------------------------------------------------------------
+总行数            : 84   (16.0 KB)
+行进路线 seg 序列 : 0
+到达最大 seg      : 0  (≈路线表第 1 行)
+丢线(lr=1) 行数   : 0
+ForkExec 状态跳变 : 0 次
+速度环采样        : 0 行（未收到带 slt/sla/slp 的主状态行；v 命令已停用，无需 --poll-v）
+--------------------------------------------------------------
+要转弯的采样      : 0 行（全程直线，没验证到转向能力）
+--------------------------------------------------------------
+PT 转弯           : 0 次（本趟没走到需要精准转弯的路段）
+--------------------------------------------------------------
+自动判定:
+  * 没有发现已知故障特征（不代表没问题，只是没命中这些判据）
+==============================================================

@@ -1,0 +1,30 @@
+[    0.057] [CMD] unknown: +CONNECTING<<CONNECTED
+[   74.988] >> gyro cal ok  bias=-48
+[   75.176] [CFG] LINE_LEVEL=0 LINE_MASK=255 LAMP_GATE=1 GATE_MAX=2 CLIP2=0 GYRO_DAMP=120 GUARD=200 OVER=200 PRE_ADV=99 D45_ADV=106 LOST_ADV=83 FINE_DPS=33 BRAKE_A_LEARN=1 ROUTE_LEN=32
+[   75.176] [LEGEND] t=ms ctl=实际写电机者(PID/LAGATE/DASH/TCPRE/TCTURN/TCBRK/STOP/NONE)
+[   75.238] [LEGEND] owns=tcst=0 wd=0 wa=0 fine=0 flt=0 slt=14,14 sla=2,2 slp=45,48 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   75.361] t=79604 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-1 d=6 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=0 base=52 dl=20 dr=20 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=16,16 sla=5,5 slp=64,65 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   75.548] t=79654 ctl=DASHS1-S8=00000000 n=0 errash: hit finish line
+[   75.858] t=79854 ctl=DASHS1-S8=11111111 n=8 err=0 se=70 steer=0 yaw=-7 d=89 seg=0 sd=0  ctl=PIDS1-S8=00001100 n=2 err=2 se=70 steer=110 yaw=12 d=191 seg=0 sd=21 sl=500 mode=GUARD owns=LA trig=0 hold=0 turn=450 rem=0 base=35 dl=46 dr=24 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=38,20 sla=32,30 slp=90,54 sflt=0 wp=1 wx=80 wo=108 wt=108 wr=0 by=9 dy=-105 gy=100
+[   75.920] t=80104 ctl=PIDS1-S8=00001100 n=2112,118 sflt=0 wp=0 wx=80 wo=120 wt=120 wr=1 by=9 dy=-93 gy=164
+[   76.917] t=80304 ctl=PIDS1-S8=00011000 n=2 err=0 se=15 steer=16 yaw=49 d=335 seg=0 sd=165 sl=500 mode=GUARD owns=LA trig=0 hold=0 turn=450 rem=0 base=52 dl=53 dr=50 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=43,41 sla=41,41 slp=114,107 sflt=0 wp=0 wx=80base=43 dl=39 dr=46 tcst=0 wd=0 wa=0 fine=0 flt=0 slt=32,38 sla=40,40 slp=76,71 sflt=0 wp=0 wx=80 wo wd=240 wa=785 pwm=-19,-48t=81054 ctl=NONES1-S8=00000000 n=0 err=-2 se=70 steer=0 yaw=96 d=706 seg=0t=0 wp=0 wx=80 wo=-30 wt=-30 wr=1 by=37 dy=30 gy=-43
+[   77.168] [TC] st=3 t=450 err=48 turn=402 wd=240 wa=261 pwm=61,-24
+[   78.039] [TC] st=4 t=465 err=39 turn=411 wd=0 wa=1374 pwm=0,0t=81454 ctl=TCBRKS1-S8=00000000 n=36 tcst=5 wd=0 wa=65 fine=0 flt=0 slt=30,30 sla=11,11 slp=105,104 sflt=0 wp=0 wx=80 wo=-30 wt=-30 wr wd=240 wa=654 pwm=0,-23
+[   78.972] [TC] st=4 t=355 err=85 turn=345 wd=0 wa=2094 pwm=0,0t=82254 ctl=TCBRKS1-S80 wr=1 by=37 dy=30 gy=-43
+[   78.972] [TC] FINISH st=5 tgt=430 turn=424 err=6 peakOver=0 t=510
+[   79.035] t=82404 ctl=Lseg=2 sd=469 sl=2280 mode=GUARD owns=LA trig=0 hold=0 turn=-1200 rem=6 base=52 dl=52 dr=52 tcst=5 wd,43 sla=38,31 slp=139,206 sflt=0 wp=0 wx=80 wo=-30 wt=-30 wr=1 by=37 dy=30 gy=-43
+[   79.347] t=83504 ctl=LAGATES1-S8=11111111 n=8 err=-2 se=70 steer=0 yaw=1152 d=1597 seg=2 sd=729 sl=2280 mode=GUARD owns=LA trig=0 hold=0 turn=-1200 rem=6 base=52 dl=52 dr=52 tcst=5 wd=0 wa=0 fine=0 flt=0 slt=43,43 sla=35,34 sld=875 sl=2280 mode=GUARD owns=LA trig=0 hold=0 turn=-1200 rem=6 base=52 dl=52 dr=52 tcst=5 wd=0 wa=0 fine=0 flt=0 slt=43,43 sla=39,59 slp=182,158 sflt=0 wp=0 wx=80 wo=-30 wt=-30 wr=1 by=37 dy=30 gy=-43
+[   84.841] t=83754 ctl=LAGATES1-S8=11111111 n=8 err=-2 se=70 steer=0 yaw=1445 d=1784 seg=2 sd=916 sl=2280 mode=GUARD owns=LA trig=0 hold=0 turn=-1200 rem=6 base=52 dl=52 dr=52 tcst=5 wd=0 wa=0 fine=0 flt=0 sl=2238 seg=2 sd=1370 sl=2280 mode=GUARD owns=LA trig=0 hold=0 turn=-1200 rem=6 base=52 dl=58 dr=46 tct=0 slt=43,34 sla=46,36 slp=81,62 sflt=0 wp=0 wx=80 wo=-30 wt=-30 wr=1 by=37 dy=30 gy=-43
+[   87.280] t=85054 c000 n=0 err=-2 se=70 steer=60 yaw=1172 d=3027 seg=2 sd=2159 sl=2280 mode=TURN owns=TC trig=2 hold=3 12 seg=2 sd=2144 sl=2280 mode=TURN owns=TC trig=2 hold=3 turn=-1200 rem=1183 base=36 dl=18 dr=18 tcst=1 wd=-1970 wa=-8312 fine=0 flt=0 slt=15,15 sla=-71,56 slp=0,0 sflt=0 wp=0 wx=80 wo=-30 wt=-30 wr=1>> gyro cal ok  bias=-58
+[   87.407] [CFG] LINE_LEVEL=0 LINE_MASK=255 LAMP_GATE=1 GATE_MAX=2 CLIP2=0 GYRO_DAM=1,1 slp=32,32 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   87.469] t=91844 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=0 d=2 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=1180 base=52 dl=17 dr=17 tcst=0 wd=-1970 wa=-8181 fine=0 flt=0 slt=14,14 sla=3,1 slp=42,47 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   87.593] t=91894 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-1 d=5 seg=0 sd=0 sl=0 mode=START owns=TG trig=0 hold=0 turn=0 rem=1180 base=52 dl=20 dr=20 tcst=0 wd=-1970 wa=-8181 fine=0 flt=0 slt=16,16 sla=5,5 slp=62,65 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   87.968] t=91944 ctl=DASHS1-S8=00000000 n=0 err=0 se=70 steer=0 yaw=-4 d=13 seg=0 sd=0 sl=0 mode=START owns=TG tri2144 ctl=DASHS1-S8=11111111 n=8 err=0 se=70 steer=0 yaw=-4 d=83 seg=0 sd=0 sl=0 mode=START owns=TG tNAL ROUTE
+[   88.094] t=92344 ctl=PIDS1-S8=00000110 n=2 err=4 se=70 steer=139 yaw=3 d=188 seg=0 sd=26 sl=500 mode=GUARD owns=LA trig=0 hold=0 turn=450 rem=1180 base=45 dl=58 dr=31 tcst=0 wd=-1970 wa=-8181 fine=0 flt=0 slt=48,25 sla=38,30 slp=128,58 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=0 by=0 dy=0 gy=0
+[   88.466] t=92394 ctl=Pd=-1970 wa=-8181 fine=0 flt=0 slt=20,37 sla=31,29 slp=63,67 sflt=0 wp=2 wx=80 wo=0 wt=0 wr=0 by=38 d=47 dl=48 dr=45 tcst=0 wd=-1970 wa=-8181 fine=0 flt=0 slt=39,37 sla=35,34 slp=108,104 sflt=0 wp=0 wx=80 wo=0 wt=0 wr=5 by=38 dy=23 gy=-138
+[   88.780] t=92794 ctl=PIDS1-S8=00010000 n=1 err=-1 se=15 steer=-18 yaw34,36 slp=45,84 sflt=0 wp=1 wx=80 wo=-114 wt=-114 wr=5 by=58 dy=112 gy=-82
+[   88.905] t=92994 ctl=PIDS1-S8=001e mm=106
+[   88.905] [TC] st=1 t=0 err=450 turn=0 wd=1240 wa=0 pwm=100,-100
+[   89.467] [TC] st=4 t=25 err=448 turn=2 wd=0 wa=3730 pwm=0,0t=93344 ctl=TCBRKS1-S8=00000000 n=0 err=-2 se=70 steer=0 yaw=59 d=698 seg=0 sd=536 sl=500 mode=TURN owns=TC trig=3 hold=3 turn=450 rem=439 base=36 dl=18 dr=18 tcst=4 wd=0 wa=2749 fin50 pwm=-19,-27t=93494 ctl=TCTURNS1-S8=00000000 n=0 err=-2 se=70 steer=0 yaw=227 d=699 seg=0 sd=537 sl=500 mode=TURN owns=TC trig=3 hold=3 turn=450 rem=271 base=36 dl=18 dr=18 tcst=2 wd=720 wa=1832 fin4,-35t=93644 ctl=TCTURNS1-S8=00000000 n=0 err=-2 se=70 steer=0 yaw=396 d=699 seg=0 sd=537 sl=500 mod=1 by=58 dy=93 gy=-296
+[   89.467] [TC] st=3 t=450 err=43 turn=407 wd=240 wa=130 pwm=62,-45
+[   89.530] [TC] st=4 t=465 =-120 wt=-120 wr=1 by=58 dy=93 gy=-296
